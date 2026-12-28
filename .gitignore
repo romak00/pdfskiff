@@ -1,0 +1,19 @@
+# Local builds and coverage
+/pdfskiff
+/pdfskiff.exe
+/bin/
+/coverage.out
+
+# Local documents and conversion results
+*.doc
+*.docx
+*.odt
+*.rtf
+*.pdf
+.~lock.*#
+~$*
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
